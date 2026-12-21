@@ -13,7 +13,18 @@ builds:
     - amd64
 dockers:
   - image_templates:
-    - "push.soh.re/{{ tolower .ProjectName }}:{{ .Tag }}"
+    - "zot.soh.re/jmainguy/httpidle:{{ .Tag }}"
+    build_flag_templates:
+      - "--label=org.opencontainers.image.authors=Jonathan Seth Mainguy <jon@soh.re>"
+      - "--label=org.opencontainers.image.created={{.Date}}"
+      - "--label=org.opencontainers.image.description=http server that keeps a connection open for a long time"
+      - "--label=org.opencontainers.image.licenses=GPL-2.0-only"
+      - "--label=org.opencontainers.image.revision={{.FullCommit}}"
+      - "--label=org.opencontainers.image.source=https://github.com/Jmainguy/httpIdle"
+      - "--label=org.opencontainers.image.title=httpIdle"
+      - "--label=org.opencontainers.image.url=https://github.com/Jmainguy/httpIdle"
+      - "--label=org.opencontainers.image.vendor=Jmainguy"
+      - "--label=org.opencontainers.image.version={{.Tag}}"
 nfpms:
 - file_name_template: '{{ .ProjectName }}_{{ .Arch }}{{ if .Arm }}v{{ .Arm }}{{ end }}'
   homepage: https://github.com/Jmainguy/httpIdle
