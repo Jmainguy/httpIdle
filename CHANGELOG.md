@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/Jmainguy/httpIdle/compare/v1.0.2...v1.0.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **release:** publish signed images to Zot after legacy registry retirement ([c7e79ee](https://github.com/Jmainguy/httpIdle/commit/c7e79eed010c9b5a38d245d97ee4eea10f76f3ca))
+
 ## [1.0.2](https://github.com/Jmainguy/httpIdle/compare/v1.0.1...v1.0.2) (2026-12-21)
 
 
